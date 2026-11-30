@@ -629,6 +629,7 @@ Networks with learnable activation functions on edges, offering a fundamentally 
 | Year | Title | Venue | Links |
 |------|-------|-------|-------|
 | 2022 | **Chain-of-Thought Prompting Elicits Reasoning in Large Language Models** | NeurIPS | [arXiv](https://arxiv.org/abs/2201.11903) |
+| 2024 | **Extracting Lexical Features from Dialects via Interpretable Dialect Classifiers** | NAACL | [ACL](https://aclanthology.org/2024.naacl-short.5/) / [Code](https://github.com/ruoyuxie/interpretable_dialect_classifier) |
 | 2025 | **ProtoLens: Fine-Grained Interpretability in Text Classification** | ACL | [arXiv](https://arxiv.org/abs/2410.17546) |
 | 2025 | **Concept Bottleneck LLMs** | ICLR | |
 | 2025 | **Circuit Tracing in Claude 3.5 Haiku** | Anthropic | [Paper](https://transformer-circuits.pub/2025/attribution-graphs/biology.html) |
